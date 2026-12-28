@@ -16,7 +16,7 @@ controllers:
       app:
         image:
           repository: docker.io/library/mariadb
-          tag: 11.8.9
+          tag: 11.8.10
         args:
           - --skip-name-resolve
           - --explicit-defaults-for-timestamp
